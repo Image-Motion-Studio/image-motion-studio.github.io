@@ -52,7 +52,7 @@ ro: {
     {q:"Cum comand?",a:"Scrie-ne în DM pe Instagram, TikTok sau Facebook și stabilim detaliile."}
   ],
   about:["Image Motion Studio transformă ideile în imagini și clipuri create cu inteligență artificială. Lucrăm pentru oameni și afaceri care vor conținut vizual atractiv, fără bugete mari și fără așteptări lungi.","De la restaurarea unei poze de familie până la o reclamă video pentru afacerea ta, combinăm instrumentele AI cu o editare atentă, ca rezultatul să arate profesionist."],
-  values:[{t:"Rapide",d:"Livrăm repede, ca să postezi exact când ai nevoie."},{t:"Accesibile",d:"Conținut profesionist, pe înțelesul oricărui buget."},{t:"Spectaculoase",d:"Imagini și clipuri care opresc scroll-ul."}]
+  values:[{t:"Rapide",d:"Livrăm repede, ca să postezi exact când ai nevoie."},{t:"Accesibile",d:"Conținut profesionist, pe măsura oricărui buget."},{t:"Spectaculoase",d:"Imagini și clipuri care opresc scroll-ul."}]
 },
 en: {
   ui: {
@@ -102,7 +102,7 @@ de: {
   ui: {
     "nav.home":"Start","nav.services":"Leistungen","nav.process":"Ablauf","nav.portfolio":"Portfolio","nav.about":"Über uns","nav.contact":"Kontakt",
     "hero.title":"KI-Bilder & Clips","hero.sub":"erschwinglich, schnell, spektakulär",
-    "hero.lead":"Vom einzelnen Bild bis zum Werbevideo: Wir machen aus Ihren Ideen Inhalte, die auf TikTok, Instagram und Facebook auffallen.",
+    "hero.lead":"Vom einzelnen Bild bis zum Werbevideo: Wir machen aus deinen Ideen Inhalte, die auf TikTok, Instagram und Facebook auffallen.",
     "hero.cta1":"Schreib uns per DM","hero.cta2":"Portfolio ansehen",
     "home.srv":"Was wir für dich erstellen","home.srvMore":"Alle Leistungen ansehen",
     "home.port":"Aktuelle Arbeiten","home.portSub":"Tippe auf einen Clip, um ihn anzusehen.","home.portMore":"Mehr ansehen",
